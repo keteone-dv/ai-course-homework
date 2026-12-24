@@ -1,0 +1,23 @@
+#Write a Python program that prompts the user to 
+#enter a 4-digit PIN code. Use 1234 as the example correct PIN.
+
+correct_pin = 1234
+
+attempts = 0
+
+while True:
+    attempts+=1
+    users_pin = int(input("Enter a Pin: "))
+    if attempts > 3:
+        print("Card Blocked")
+        break
+    elif users_pin == correct_pin:
+        print("Access Granted! ")
+        break
+    else:
+        print(f"Incorrect Pin. Remaining Attempts: {attempts} ")
+    
+
+    
+
+

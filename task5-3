@@ -1,0 +1,11 @@
+string = "Python2026"
+filtered_string = ""
+for s in string:
+    if s.isdigit():
+        continue
+    else:
+        filtered_string+=s
+print(f"Filtered Text: {filtered_string}")
+
+
+
